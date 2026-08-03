@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+*.pyc
+inputs/
+painting_dataset/
+rfdetr_dataset/
+segmentation_dataset/
+results/
+inference_results/
+output/
+onnx_export/
